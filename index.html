@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Karen Boock: publicitária, Gerente de Mídia e mestranda em Comunicação. Estratégia digital, produção audiovisual e gestão de equipe.">
+<meta property="og:title" content="Karen Boock | Estratégia digital">
+<meta property="og:description" content="Publicitária, Gerente de Mídia e mestranda em Comunicação.">
+<meta property="og:image" content="img/karen-boock.webp">
+<title>Karen Boock | Estratégia digital</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%230c0c0d%27/%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%276%27 fill=%27%23ff4d3d%27/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: executivo, seguro, enxuto
+   IDEA: sala de controle de TV; preto profundo e um ponto vermelho de sinal
+   PICTURE: retrato em preto e branco numa moldura de monitor
+   COLOUR and TYPE: preto, grafite, marfim, vermelho #ff4d3d; Sora + Inter
+   LAYOUT: hero, números, áreas, produções em cartões compactos, outros trabalhos, experiência, contato */
+:root{color-scheme:dark;--bg:#0c0c0d;--panel:#151518;--panel2:#1f1f24;--ink:#f2f0ec;--mute:#a3a19c;--line:#2a2a2f;--rec:#ff4d3d}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.1;text-wrap:balance}
+h2{font-size:clamp(26px,3.2vw,38px);font-weight:300;margin-bottom:22px}
+h2 b{font-weight:700}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto}
+.band{padding:clamp(40px,6vw,88px) max(5vw,18px)}
+nav{position:sticky;top:0;z-index:5;background:rgba(12,12,13,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:22px;padding:12px max(5vw,18px)}
+.logo{font-family:Sora;font-weight:300;text-decoration:none;margin-right:auto}
+.logo b{font-weight:700}
+.links{display:flex;gap:22px;font-size:15px}
+.links a{text-decoration:none;color:var(--mute);padding:8px 0}
+.links a:hover{color:var(--ink)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--rec);outline-offset:3px}
+.hero{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(24px,5vw,64px);align-items:center}
+.onair{display:inline-flex;align-items:center;gap:9px;font-size:14px;font-weight:600;border:1px solid var(--line);background:var(--panel);border-radius:99px;padding:6px 14px;margin:0 0 20px}
+.onair i{width:8px;height:8px;border-radius:50%;background:var(--rec);box-shadow:0 0 10px var(--rec);flex:none;animation:blink 1.8s infinite}
+@keyframes blink{50%{opacity:.3}}
+.name{font-size:clamp(46px,7vw,92px);font-weight:300;letter-spacing:-.02em}
+.name b{display:block;font-weight:700}
+.lead{color:var(--mute);max-width:32em;margin:18px 0 26px}
+.lead strong{color:var(--ink);font-weight:600}
+.cta{display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:6px;font-weight:600;text-decoration:none;border:1px solid #3a3a40;background:var(--panel);font-size:15px}
+.btn.solid{background:var(--ink);color:#0c0c0d;border-color:var(--ink)}
+.screen{margin:0;padding:10px;background:var(--panel);border:1px solid var(--line);border-radius:14px;box-shadow:0 30px 60px -30px #000}
+.screen img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;border-radius:8px}
+.stats{list-style:none;margin:clamp(36px,5vw,64px) 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.stats li{border-left:2px solid var(--rec);padding:2px 0 2px 14px}
+.stats strong{display:block;font-family:Sora;font-size:clamp(20px,2.4vw,28px);font-weight:700;line-height:1.15}
+.stats span{color:var(--mute);font-size:14px}
+.areas{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.areas div{background:var(--panel);padding:20px}
+.areas h3{font-size:17px;font-weight:600;margin-bottom:6px;display:flex;align-items:center;gap:9px}
+.areas h3::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--rec);flex:none}
+.areas p{margin:0;color:var(--mute);font-size:15px}
+.feat{display:grid;grid-template-columns:200px minmax(0,1fr);gap:clamp(18px,3vw,32px);align-items:center;background:radial-gradient(120% 100% at 100% 0,rgba(255,77,61,.16),transparent 60%),var(--panel);border:1px solid var(--line);border-radius:14px;padding:clamp(16px,2.6vw,26px);margin-bottom:16px}
+.thumb{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:8px}
+.prize{display:inline-flex;align-items:center;gap:8px;font-family:Sora;font-weight:600;font-size:13.5px;color:var(--rec);margin-bottom:10px}
+.prize svg{width:18px;height:18px;flex:none;fill:var(--rec)}
+.feat h3{font-size:clamp(22px,2.8vw,32px);font-weight:700}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 12px;padding:0;list-style:none}
+.tags li{font-size:13px;background:var(--panel2);border-radius:5px;padding:4px 10px}
+.tags li.role{background:var(--rec);color:#0c0c0d;font-weight:600}
+.desc{color:var(--mute);margin:0 0 16px;font-size:15px;max-width:36em}
+.big{display:grid;grid-template-columns:170px minmax(0,1fr);gap:18px clamp(18px,3vw,32px);align-items:center;background:radial-gradient(120% 100% at 100% 0,rgba(255,77,61,.16),transparent 60%),var(--panel);border:1px solid var(--line);border-radius:16px;padding:clamp(16px,3vw,32px)}
+.big h3{font-size:clamp(26px,3.4vw,40px);font-weight:700}
+.big .org{margin:6px 0 10px}
+.who{margin:0;font-size:15px;border-left:2px solid var(--rec);padding-left:12px;max-width:40em}
+.big .steps{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(20px,4vw,48px);row-gap:16px}
+.big .steps div{grid-template-columns:minmax(0,1fr);gap:3px}
+.big .cta{grid-column:1/-1}
+@media(max-width:700px){.big{grid-template-columns:96px minmax(0,1fr);align-items:start}.big .steps{grid-template-columns:minmax(0,1fr)}.big h3{font-size:24px}.who{grid-column:1/-1}.big .btn{min-height:42px;padding:0 14px;font-size:14px}}
+.short{display:none;color:var(--mute);font-size:14px;margin:0 0 12px}
+.pair{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.tags li.soon{border:1px solid var(--rec);color:var(--rec);background:transparent}
+.go.off{color:var(--mute)}.go.off::after{content:none}
+.mini{display:grid;grid-template-columns:96px minmax(0,1fr);gap:16px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px}
+.mini h3{font-size:19px;font-weight:700}
+.mini .tags{margin:8px 0 10px}
+.mini .desc{margin-bottom:10px;font-size:14.5px}
+.go{font-weight:600;font-size:15px;color:var(--ink);text-decoration:none;display:inline-flex;align-items:center;gap:6px;min-height:36px}
+.go::after{content:"↗";color:var(--rec)}
+.go:hover{color:var(--rec)}
+.work{background:var(--panel)}
+.top{display:flex;justify-content:space-between;align-items:end;gap:14px;flex-wrap:wrap;margin-bottom:22px}
+.top h2{margin:0}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{font:inherit;font-size:14px;min-height:40px;padding:0 15px;border-radius:99px;border:1px solid #34343a;background:transparent;color:var(--ink);cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);color:#0c0c0d;border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.card{display:block;text-decoration:none;background:var(--bg);border:1px solid var(--line);border-radius:10px;overflow:hidden;transition:border-color .2s}
+.card:hover{border-color:#55555d}
+.card img{display:block;width:100%;aspect-ratio:400/313;object-fit:cover}
+.card h3{font-size:14.5px;font-weight:600;line-height:1.3;padding:11px 13px 13px;font-family:Inter}
+.more{margin:20px 0 0;color:var(--mute);font-size:15px}
+.more a{color:var(--ink);font-weight:600}
+.case{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:18px clamp(20px,4vw,48px);background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:clamp(16px,2.6vw,28px);margin-bottom:24px}
+.case h3{font-size:clamp(20px,2.4vw,26px);font-weight:700}
+.case .org{margin:6px 0 0}
+.steps{margin:0;display:grid;gap:12px}
+.steps div{display:grid;grid-template-columns:92px minmax(0,1fr);gap:12px}
+.steps dt{font-family:Sora;font-weight:600;font-size:14px;color:var(--rec)}
+.steps dd{margin:0;font-size:15px}
+.shots{grid-column:1/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;max-width:560px}
+.shots img{display:block;width:100%;aspect-ratio:400/313;object-fit:cover;border-radius:8px}
+@media(max-width:700px){.case{grid-template-columns:minmax(0,1fr)}.steps div{grid-template-columns:minmax(0,1fr);gap:2px}}
+.frs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.fb{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:18px}
+.fb h3{font-size:18px;font-weight:600;margin-bottom:4px}
+.fb .go{margin-top:10px}
+.fb p{margin:0 0 14px;color:var(--mute);font-size:15px}
+.pics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.pics button{all:unset;cursor:zoom-in;display:block;border-radius:7px;overflow:hidden;aspect-ratio:1/1;outline-offset:2px}
+.pics button:focus-visible{outline:3px solid var(--rec)}
+.pics img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .25s}
+.pics button:hover img{transform:scale(1.06)}
+.lb{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.88);display:none;align-items:center;justify-content:center;padding:clamp(12px,4vw,48px)}
+.lb.on{display:flex}
+.lb img{max-width:min(100%,900px);max-height:86vh;width:auto;height:auto;border-radius:10px;box-shadow:0 20px 60px #000;animation:pop .2s ease-out}
+@keyframes pop{from{transform:scale(.94);opacity:0}}
+.lb button{position:absolute;top:14px;right:14px;width:44px;height:44px;border-radius:50%;border:1px solid #444;background:#1a1a1d;color:#fff;font-size:22px;cursor:pointer}
+.lb p{position:absolute;bottom:14px;left:0;right:0;text-align:center;color:#ccc;font-size:14px;margin:0}
+@media(max-width:700px){.frs{grid-template-columns:minmax(0,1fr)}.fb{padding:14px}.pics{grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}}
+@media(prefers-reduced-motion:reduce){.lb img{animation:none}.pics img{transition:none}}
+.frh{font-size:17px;font-weight:600;color:var(--mute);margin:8px 0 6px}
+.fr .go{min-height:0;margin-left:4px}
+.fr{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(24px,5vw,64px)}
+.fr li{padding:16px 0;border-top:1px solid var(--line)}
+.fr h3{font-size:17px;font-weight:600;margin-bottom:4px;display:flex;align-items:center;gap:10px}
+.fi{width:22px;height:22px;flex:none;stroke:var(--rec);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.fr p{padding-left:32px}
+.fr p{margin:0;color:var(--mute);font-size:15px}
+@media(max-width:700px){.fr{grid-template-columns:minmax(0,1fr)}.fr li{padding:12px 0}}
+.cols{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(28px,6vw,80px)}
+.tl{list-style:none;margin:0;padding:0}
+.tl li{display:grid;grid-template-columns:96px minmax(0,1fr);gap:16px;padding:16px 0;border-top:1px solid var(--line)}
+.when{font-family:Sora;font-size:13.5px;font-weight:600;color:var(--mute);white-space:nowrap;padding-top:2px}
+.tl li:first-child .when{color:var(--rec)}
+.tl h3{font-size:17px;font-weight:600}
+.org{color:var(--mute);font-size:14.5px;margin:2px 0 6px}
+.tl p:last-child{margin:0;font-size:15px}
+.tl .org+p{margin:0;font-size:15px}
+.edu{list-style:none;margin:0 0 28px;padding:0}
+.edu li{padding:12px 0;border-top:1px solid var(--line)}
+.edu strong{display:block;font-weight:600;line-height:1.35}
+.edu span{color:var(--mute);font-size:14px}
+.res{margin:6px 0 0;font-size:14px;color:var(--mute);line-height:1.5}
+.res em{color:var(--ink);font-style:normal;font-weight:500}
+.em{color:var(--rec);font-size:12.5px;font-weight:600;margin-left:6px;white-space:nowrap}
+h4{font-family:Sora;font-size:15px;font-weight:600;margin:0 0 10px}
+.chipset{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 20px;padding:0;list-style:none}
+.chipset li{background:var(--panel2);border-radius:6px;padding:5px 11px;font-size:14px}
+.lv{margin:0 0 22px;display:grid;gap:8px}
+.lv div{display:grid;grid-template-columns:112px minmax(0,1fr);gap:12px;font-size:15px}
+.lv dt{color:var(--mute)}
+.lv dd{margin:0}
+.soft{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}
+.soft div{display:flex;flex-direction:column;gap:12px;background:linear-gradient(160deg,rgba(255,77,61,.10),transparent 55%),var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px 16px;font-family:Sora;font-weight:600;font-size:15px;line-height:1.3}
+.soft svg{width:28px;height:28px;stroke:var(--rec);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.bars{list-style:none;margin:0 0 22px;padding:0;display:grid;gap:11px}
+.bars li{display:grid;grid-template-columns:86px minmax(0,1fr) 98px;align-items:center;gap:12px;font-size:15px}
+.seg{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}
+.seg i{height:8px;border-radius:2px;background:var(--panel2)}
+.seg i.on{background:var(--rec);transition:background .3s}
+.tl2{color:var(--mute);font-size:13.5px;text-align:right;white-space:nowrap}
+@media(max-width:960px){.soft{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:600px){.soft{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.soft div{padding:14px;font-size:14px;gap:10px}.bars li{grid-template-columns:78px minmax(0,1fr) 88px;gap:10px}}
+.screen{position:relative}
+.rec{position:absolute;top:20px;left:20px;display:flex;align-items:center;gap:7px;font:600 12px/1 Sora,sans-serif;letter-spacing:.06em;color:#fff;background:rgba(12,12,13,.6);backdrop-filter:blur(6px);padding:6px 10px;border-radius:5px}
+.rec i{width:9px;height:9px;border-radius:50%;background:var(--rec);box-shadow:0 0 10px var(--rec);animation:blink 1.4s infinite}
+.btn.pdf::before{content:"";width:14px;height:14px;margin-right:8px;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 3v12m0 0l-5-5m5 5l5-5M4 19h16' stroke='black' stroke-width='2.4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 3v12m0 0l-5-5m5 5l5-5M4 19h16' stroke='black' stroke-width='2.4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E") center/contain no-repeat}
+.note{color:var(--mute);font-size:14px;margin:10px 0 0;min-height:1em}
+@media(max-width:600px){.rec{top:9px;left:9px;font-size:9px;padding:4px 6px;gap:5px}.rec i{width:7px;height:7px}}
+@media(prefers-reduced-motion:reduce){.rec i{animation:none}}
+.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(24px,5vw,64px);align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:clamp(22px,4vw,44px)}
+.contact h2{margin-bottom:16px}
+.clist{list-style:none;margin:0;padding:0}
+.clist li{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:12px 0;border-bottom:1px solid var(--line);font-size:15px}
+.clist li:last-child{border-bottom:0}
+.clist li span:first-child{color:var(--mute)}
+.clist a{font-weight:600;overflow-wrap:anywhere}
+footer{padding:24px max(5vw,18px) 32px;font-size:13.5px;color:var(--mute);text-align:center}
+@media(max-width:960px){.areas{grid-template-columns:repeat(2,minmax(0,1fr))}.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.pair{grid-template-columns:minmax(0,1fr)}.mini .desc{display:block}}
+@media(max-width:760px){.cols,.contact{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){
+.links{display:none}
+.hero{grid-template-columns:minmax(0,1fr) 120px;gap:16px;align-items:end}
+.hero>div:first-child{display:contents}
+.onair{grid-column:1/-1;margin:0;justify-self:start}
+.name{grid-column:1;font-size:46px}
+.screen{grid-column:2;grid-row:2;padding:5px;border-radius:10px}
+.lead,.cta{grid-column:1/-1;margin:0}
+.stats{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:18px}
+.areas{grid-template-columns:minmax(0,1fr)}
+.areas div{padding:14px 16px}
+.feat{grid-template-columns:104px minmax(0,1fr);align-items:start;gap:14px}
+.feat .desc{display:none}
+.feat .short{display:block}
+.feat .btn{min-height:40px;padding:0 14px;font-size:14px}
+.mini{grid-template-columns:76px minmax(0,1fr);gap:13px;padding:12px}
+.mini .desc{display:none}
+.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.card h3{font-size:13.5px;padding:9px 10px 11px}
+.tl li{grid-template-columns:minmax(0,1fr);gap:2px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.onair i{animation:none}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+<a class="logo" href="#inicio">KAREN <b>BOOCK</b></a>
+<div class="links"><a href="#case">Case</a><a href="#producoes">Produções</a><a href="#frentes">Outras frentes</a><a href="#experiencia">Experiência</a><a href="#contato">Contato</a></div>
+</div></nav>
+
+<header id="inicio" class="band"><div class="wrap">
+<div class="hero">
+<div>
+<p class="onair"><i aria-hidden="true"></i>Publicitária · Mestranda em Comunicação</p>
+<h1 class="name">Karen<b>Boock</b></h1>
+<p class="lead">Publicitária e Gerente de Mídia da <strong>Associação Sul de Rondônia</strong>. Atuo em comunicação digital e produção audiovisual, com foco em YouTube e redes sociais. Coordeno a equipe de mídia, administro o estúdio e conduzo projetos do planejamento à entrega, incluindo a produção e a cobertura de eventos.</p>
+<div class="cta"><a class="btn solid" href="#case">Ver trabalhos</a><a class="btn pdf" href="curriculo-karen-boock.pdf" download="Curriculo Karen Boock.pdf">Baixar currículo em PDF</a></div>
+</div>
+<figure class="screen"><img src="img/karen-boock.webp" alt="Retrato de Karen Boock"><figcaption class="rec"><i aria-hidden="true"></i>REC</figcaption></figure>
+</div>
+<ul class="stats">
+<li><strong>Gestão de mídia</strong><span>equipe, estúdio e canais digitais</span></li>
+<li><strong>2 programas</strong><span>no YouTube, além de webséries e um curta</span></li>
+<li><strong>Melhor Filme</strong><span>Júri Popular, CineRO 2025</span></li>
+<li><strong>Mestrado</strong><span>em Comunicação, UNASP</span></li>
+</ul>
+</div></header>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+<h2>Áreas de <b>atuação</b></h2>
+<div class="areas">
+<div><h3>Estratégia digital</h3><p>Planejamento de conteúdo para YouTube e redes sociais, campanhas no Meta Ads e programas próprios.</p></div>
+<div><h3>Equipe e estúdio</h3><p>Gestão da equipe de mídia e administração do estúdio, das pautas e dos prazos.</p></div>
+<div><h3>Projetos audiovisuais</h3><p>Concepção, roteiro, direção e produção de filmes, webséries e programas.</p></div>
+<div><h3>Projetos e eventos</h3><p>Gestão de projetos do planejamento à entrega, com produção e cobertura de eventos.</p></div>
+</div>
+</div></section>
+
+<section id="case" class="band" style="padding-top:0"><div class="wrap">
+<h2>Case em <b>destaque</b></h2>
+<article class="big">
+<img class="thumb" src="img/prontos-para-a-colheita.webp" alt="Pôster do filme Prontos para a Colheita" loading="lazy">
+<div>
+<span class="prize"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"/></svg>Melhor Filme · Júri Popular · CineRO 2025</span>
+<h3>Prontos para a Colheita</h3>
+<p class="org">V Assembleia Quadrienal da Associação Sul de Rondônia · 2024</p>
+<p class="who">Liderança do conceito e do planejamento estratégico, com a equipe de mídia. Direção do filme.</p>
+</div>
+<dl class="steps">
+<div><dt>Desafio</dt><dd>Assembleias quadrienais costumam ter formato administrativo, centrado na nomeação de líderes. A proposta foi transformar o evento em uma experiência de comunicação para toda a igreja.</dd></div>
+<div><dt>Conceito</dt><dd>Criação do nome e da narrativa: as quatro etapas do crescimento de uma planta, semente, cultivo, cuidado e colheita, ligadas aos quatro anos do quadriênio. A colheita representa os resultados do período e o chamado bíblico para a seara.</dd></div>
+<div><dt>Entregas</dt><dd>Site próprio com os resultados do quadriênio e vídeos de cada departamento, um curta-metragem e uma música tema.</dd></div>
+<div><dt>Resultado</dt><dd>O filme venceu o Júri Popular como Melhor Filme na categoria curta-metragem do 3º CineRO, Festival de Cinema de Rondônia, em 2025.</dd></div>
+</dl>
+<div class="cta"><a class="btn solid" href="https://prontosparacolheita.com.br" target="_blank" rel="noopener">Ver o site do evento</a><a class="btn" href="https://www.youtube.com/watch?v=AI4DI6R8nWs" target="_blank" rel="noopener">Assistir ao filme</a></div>
+</article>
+</div></section>
+
+<section id="producoes" class="band" style="padding-top:0"><div class="wrap">
+<h2>Produções <b>audiovisuais</b></h2>
+<article class="feat">
+<img class="thumb" src="img/preparacao.webp" alt="Capa do programa Preparação" loading="lazy">
+<div>
+<span class="prize"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v12H4z M10 9.5v5l4.5-2.5z"/></svg>Programa digital no YouTube</span>
+<h3>Preparação</h3>
+<ul class="tags"><li class="role">Criação e direção</li><li>+20 episódios</li></ul>
+<p class="short">Culinária saudável com evangelismo digital.</p>
+<p class="desc">Formato próprio, produzido com a equipe de mídia. Concebido para a preparação do público adventista para o sábado, com receitas saudáveis e uma mensagem sobre Jesus em cada episódio. Pelas receitas, passou a alcançar um público além da igreja.</p>
+<a class="btn solid" href="https://www.youtube.com/playlist?list=PLZTlZCM6BAvlmcJXeBoO_KbpBmUFb4TC3" target="_blank" rel="noopener">Assistir no YouTube</a>
+</div>
+</article>
+<div class="pair">
+<article class="mini">
+<img class="thumb" src="img/lacos-programa.webp" alt="Capa do programa Laços" loading="lazy">
+<div>
+<h3>Laços, o programa</h3>
+<ul class="tags"><li class="role">Criação e direção</li><li>YouTube</li><li class="soon">Estreia em dez. 2026</li></ul>
+<p class="desc">Programa sobre família e relacionamentos, com uma psicóloga, em linguagem pensada para quem está fora da igreja.</p>
+
+</div>
+</article>
+<article class="mini">
+<img class="thumb" src="img/lacos-webserie.webp" alt="Pôster da websérie Laços" loading="lazy">
+<div>
+<h3>Laços, a websérie</h3>
+<ul class="tags"><li class="role">Roteiro e direção</li><li>Websérie</li><li>2026</li></ul>
+<p class="desc">Série em quatro episódios para o concílio da AFAM, coproduzida com a Associação Norte de Rondônia e Acre.</p>
+<a class="go" href="https://www.youtube.com/playlist?list=PLg7vVjTMs6Z7OWxnIShpSm5iHFkmURKHK" target="_blank" rel="noopener">Assistir no YouTube</a>
+</div>
+</article>
+<article class="mini">
+<img class="thumb" src="img/extraordinario.webp" alt="Pôster da websérie Extraordinário" loading="lazy">
+<div>
+<h3>Extraordinário</h3>
+<ul class="tags"><li class="role">Produção</li><li>Websérie</li><li>2024</li></ul>
+<p class="desc">Série em quatro episódios para o VI Campori da Associação, distribuída pelo Feliz 7 Play.</p>
+<a class="go" href="https://www.youtube.com/playlist?list=PLg7vVjTMs6Z5lc85ICF62Mus7UhhaGnly" target="_blank" rel="noopener">Assistir no YouTube</a>
+</div>
+</article>
+</div>
+</div></section>
+
+<section id="frentes" class="band work"><div class="wrap">
+<h2>Outras <b>frentes</b></h2>
+<article class="case">
+<div class="case-h"><span class="prize"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8v5"/></svg>Case · 2021 a 2023</span><h3>Campanhas de matrícula no Meta Ads</h3><p class="org">Educação Adventista Sul de Rondônia, como Gerente de Marketing</p></div>
+<dl class="steps">
+<div><dt>Objetivo</dt><dd>Atrair famílias para as matrículas das escolas adventistas da região.</dd></div>
+<div><dt>Estratégia</dt><dd>Campanhas pagas no Facebook e no Instagram, apoiadas por conteúdo nas redes e por CRM para acompanhar os contatos.</dd></div>
+<div><dt>Execução</dt><dd>Planejamento, criação das peças, configuração dos anúncios e acompanhamento dos resultados.</dd></div>
+</dl>
+</article>
+<h3 class="frh">Outras competências</h3>
+<ul class="fr">
+<li><h3><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2"/><path d="M11 18.5h2"/></svg>Gestão de redes sociais</h3><p>Gestão da social media e da linha editorial do Instagram da Associação, com produção pontual de peças. <a class="go" href="https://www.instagram.com/adventistasulrondonia/" target="_blank" rel="noopener">Ver o perfil</a></p></li>
+<li><h3><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M8 20h8M12 16v4M10.5 8.2v4.6l4-2.3z"/></svg>Edição de vídeo</h3><p>Vídeos institucionais, testemunhos e conteúdo para redes, no Premiere e no CapCut.</p></li>
+<li><h3><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3l1.6-2.5h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg>Fotografia</h3><p>Cobertura de eventos, retratos corporativos e fotos institucionais, com tratamento no Lightroom.</p></li>
+<li><h3><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.5 3.5l2 2-9 9-2.6.6.6-2.6z"/><path d="M8.4 15.6c-1.8 0-3 1.2-3 2.8 0 1.2-.8 1.8-1.9 2.1 3.6.9 6.9-.3 6.9-3.1"/></svg>Design</h3><p>Peças para campanhas, redes sociais e identidades visuais, no Photoshop e no Canva.</p></li>
+</ul>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+<h2>Competências <b>comportamentais</b></h2>
+<div class="soft"><div><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M16 5a3 3 0 010 6M18 14c2 .6 3.5 2.6 3.5 5"/></svg><span>Liderança de equipe</span></div><div><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M8 15l2.5 2.5L16 13"/></svg><span>Organização e gestão de prazos</span></div><div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 00-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0012 3z"/></svg><span>Criatividade aplicada a soluções</span></div><div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h12v9H8l-4 3z"/><path d="M16 9h4v8l-3-2h-6v-1"/></svg><span>Comunicação e bom relacionamento</span></div><div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg><span>Aprendizado rápido</span></div><div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg><span>Proatividade</span></div></div>
+</div></section>
+
+<section id="experiencia" class="band"><div class="wrap cols">
+<div>
+<h2><b>Experiência</b></h2>
+<ol class="tl">
+<li><span class="when">2023 · hoje</span><div><h3>Gerente de Mídia</h3><p class="org">Associação Sul de Rondônia da IASD</p><p>Coordenação da equipe de mídia e do estúdio, comunicação digital com foco em YouTube e redes sociais, gestão de projetos audiovisuais e de eventos.</p></div></li>
+<li><span class="when">2021 · 2023</span><div><h3>Gerente de Marketing</h3><p class="org">Educação Adventista Sul de Rondônia</p><p>Planejamento das campanhas de matrícula, gestão de marca e de anúncios no Meta, CRM, design, foto e vídeo.</p></div></li>
+<li><span class="when">2019 · 2021</span><div><h3>Orientadora Educacional</h3><p class="org">IAAMO, Mirante da Serra</p><p>Mediação entre escola e famílias e condução de projetos com alunos.</p></div></li>
+<li><span class="when">Início</span><div><h3>Agências de publicidade</h3><p class="org">Synesthezia Agency, Columbia, Maryland, EUA</p><p>Social media e fotografia.</p><p class="org" style="margin-top:8px">Agência Zoom, Artur Nogueira, SP</p><p>Fotografia.</p></div></li>
+</ol>
+</div>
+<div>
+<h2><b>Formação</b></h2>
+<ul class="edu">
+<li><strong>Mestrado em Comunicação<span class="em">em andamento</span></strong><span>UNASP · orientação do Dr. Derson Lopes Junior</span><p class="res"><em>Comunicação e pertencimento: sensemaking e sensegiving no vínculo de adolescentes com uma organização juvenil religiosa.</em> Pesquisa sobre como a comunicação do Clube de Desbravadores influencia a identificação de adolescentes de 10 a 15 anos com o clube e com a igreja, a partir do descompasso entre o alto engajamento no clube e o vínculo mais frágil com a igreja.</p></li>
+<li><strong>Publicidade e Propaganda</strong><span>UNASP · 2013 a 2016</span></li>
+<li><strong>Pós em Terapia de Família e Casal</strong><span>CAIFCOM · 2017 a 2018</span></li>
+</ul>
+<h4>Ferramentas</h4>
+<ul class="bars"><li><span class="tn">Photoshop</span><span class="seg" data-v="4" aria-label="Avançado"><i></i><i></i><i></i><i></i><i></i></span><span class="tl2">Avançado</span></li><li><span class="tn">Lightroom</span><span class="seg" data-v="4" aria-label="Avançado"><i></i><i></i><i></i><i></i><i></i></span><span class="tl2">Avançado</span></li><li><span class="tn">CapCut</span><span class="seg" data-v="4" aria-label="Avançado"><i></i><i></i><i></i><i></i><i></i></span><span class="tl2">Avançado</span></li><li><span class="tn">Canva</span><span class="seg" data-v="4" aria-label="Avançado"><i></i><i></i><i></i><i></i><i></i></span><span class="tl2">Avançado</span></li><li><span class="tn">Meta Ads</span><span class="seg" data-v="3" aria-label="Bom domínio"><i></i><i></i><i></i><i></i><i></i></span><span class="tl2">Bom domínio</span></li><li><span class="tn">Premiere</span><span class="seg" data-v="2" aria-label="Intermediário"><i></i><i></i><i></i><i></i><i></i></span><span class="tl2">Intermediário</span></li></ul>
+<h4>Idiomas</h4>
+<dl class="lv">
+<div><dt>Inglês</dt><dd>Intermediário</dd></div>
+<div><dt>Espanhol</dt><dd>Leitura e compreensão oral; conversação básica</dd></div>
+</dl>
+</div>
+</div></section>
+
+<section id="contato" class="band" style="padding-top:0"><div class="wrap contact">
+<div>
+<h2><b>Contato</b></h2>
+<div class="cta"><a class="btn solid" href="https://wa.me/5569992434533" target="_blank" rel="noopener">Chamar no WhatsApp</a><a class="btn pdf" href="curriculo-karen-boock.pdf" download="Curriculo Karen Boock.pdf">Baixar currículo em PDF</a></div>
+</div>
+<ul class="clist">
+<li><span>E-mail</span><a href="mailto:karen.boock@adventistas.org">karen.boock@adventistas.org</a></li>
+<li><span>Telefone</span><a href="https://wa.me/5569992434533" target="_blank" rel="noopener">(69) 99243-4533</a></li>
+<li><span>Cidade</span><span>Ji-Paraná, Rondônia</span></li>
+</ul>
+</div></section>
+
+<footer>Karen Boock · Ji-Paraná, Rondônia</footer>
+
+<script>
+{
+const segs=[...document.querySelectorAll('.seg')];
+const fill=s=>{const v=+s.dataset.v;[...s.children].forEach((i,n)=>{if(n<v)setTimeout(()=>i.classList.add('on'),n*110)});};
+const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(rm||!('IntersectionObserver' in window)){segs.forEach(s=>[...s.children].forEach((i,n)=>{if(n<+s.dataset.v)i.classList.add('on')}));}
+else{const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){fill(e.target);io.unobserve(e.target);}}),{threshold:.6});segs.forEach(s=>io.observe(s));}
+}
+</script>
+</body>
+</html>
